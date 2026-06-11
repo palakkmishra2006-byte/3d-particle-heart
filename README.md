@@ -23,9 +23,6 @@ When the page loads:
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- Three.js
+- HTML
 
-## 📂 Project Structure
+
